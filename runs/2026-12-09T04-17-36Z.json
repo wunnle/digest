@@ -1,0 +1,611 @@
+{
+  "collection_schema": 3,
+  "generated_at": "2026-12-09T04:17:36Z",
+  "window": {
+    "start": "2026-12-08T04:17:36Z",
+    "end": "2026-12-09T04:17:36Z",
+    "timezone": "UTC",
+    "duration_hours": 24
+  },
+  "scope": {
+    "sources": [
+      {
+        "id": "x:simonw",
+        "type": "x",
+        "target": "simonw",
+        "label": "Simon Willison",
+        "enabled": true,
+        "addedAt": "2026-09-24T04:17:31Z"
+      },
+      {
+        "id": "x:mitsuhiko",
+        "type": "x",
+        "target": "mitsuhiko",
+        "label": "Armin Ronacher",
+        "enabled": true,
+        "addedAt": "2026-09-24T04:17:31Z"
+      },
+      {
+        "id": "x:badlogicgames",
+        "type": "x",
+        "target": "badlogicgames",
+        "label": "Mario Zechner",
+        "enabled": true,
+        "addedAt": "2026-09-24T04:17:31Z"
+      },
+      {
+        "id": "x:steipete",
+        "type": "x",
+        "target": "steipete",
+        "label": "Peter Steinberger",
+        "enabled": true,
+        "addedAt": "2026-09-24T04:17:31Z"
+      },
+      {
+        "id": "x:thorstenball",
+        "type": "x",
+        "target": "thorstenball",
+        "label": "Thorsten Ball",
+        "enabled": true,
+        "addedAt": "2026-09-24T04:17:31Z"
+      },
+      {
+        "id": "x:geoffreylitt",
+        "type": "x",
+        "target": "geoffreylitt",
+        "label": "Geoffrey Litt",
+        "enabled": true,
+        "addedAt": "2026-09-24T04:17:31Z"
+      },
+      {
+        "id": "x:hamelhusain",
+        "type": "x",
+        "target": "HamelHusain",
+        "label": "Hamel Husain",
+        "enabled": true,
+        "addedAt": "2026-09-24T04:17:31Z"
+      },
+      {
+        "id": "x:rlancemartin",
+        "type": "x",
+        "target": "RLanceMartin",
+        "label": "Lance Martin",
+        "enabled": true,
+        "addedAt": "2026-09-24T04:17:31Z"
+      },
+      {
+        "id": "x:sgoedecke",
+        "type": "x",
+        "target": "sgoedecke",
+        "label": "Sean Goedecke",
+        "enabled": true,
+        "addedAt": "2026-09-24T04:17:31Z"
+      },
+      {
+        "id": "x:birgitta410",
+        "type": "x",
+        "target": "birgitta410",
+        "label": "Birgitta Böckeler",
+        "enabled": true,
+        "addedAt": "2026-09-24T04:17:31Z"
+      },
+      {
+        "id": "x:bcherny",
+        "type": "x",
+        "target": "bcherny",
+        "label": "Boris Cherny",
+        "enabled": true,
+        "addedAt": "2026-09-24T04:17:31Z"
+      },
+      {
+        "id": "x:trq212",
+        "type": "x",
+        "target": "trq212",
+        "label": "Thariq Shihipar",
+        "enabled": true,
+        "addedAt": "2026-09-24T04:17:31Z"
+      },
+      {
+        "id": "x:_sholtodouglas",
+        "type": "x",
+        "target": "_sholtodouglas",
+        "label": "Sholto Douglas",
+        "enabled": true,
+        "addedAt": "2026-09-24T04:17:31Z"
+      },
+      {
+        "id": "x:karpathy",
+        "type": "x",
+        "target": "karpathy",
+        "label": "Andrej Karpathy",
+        "enabled": true,
+        "addedAt": "2026-09-24T04:17:31Z"
+      },
+      {
+        "id": "youtube:t3dotgg",
+        "type": "youtube",
+        "target": "t3dotgg",
+        "enabled": true,
+        "addedAt": "2026-09-25T06:34:31.582Z"
+      },
+      {
+        "id": "bluesky:danabra.mov",
+        "type": "bluesky",
+        "target": "danabra.mov",
+        "enabled": true,
+        "addedAt": "2026-09-25T11:48:52.124Z"
+      },
+      {
+        "id": "youtube:calebwritescode",
+        "type": "youtube",
+        "target": "calebwritescode",
+        "enabled": true,
+        "addedAt": "2026-09-25T11:48:58.816Z"
+      },
+      {
+        "id": "youtube:matthew_berman",
+        "type": "youtube",
+        "target": "matthew_berman",
+        "enabled": true,
+        "addedAt": "2026-09-25T11:49:06.119Z"
+      },
+      {
+        "id": "youtube:twominutepapers",
+        "type": "youtube",
+        "target": "TwoMinutePapers",
+        "enabled": true,
+        "addedAt": "2026-09-25T11:49:12.038Z"
+      },
+      {
+        "id": "x:adamwathan",
+        "type": "x",
+        "target": "adamwathan",
+        "enabled": true,
+        "addedAt": "2026-09-25T12:03:17.198Z"
+      },
+      {
+        "id": "x:mustafaakin",
+        "type": "x",
+        "target": "mustafaakin",
+        "enabled": true,
+        "addedAt": "2026-09-27T05:13:12.037Z"
+      },
+      {
+        "id": "x:dfeinition",
+        "type": "x",
+        "target": "dfeinition",
+        "enabled": true,
+        "addedAt": "2026-10-06T15:41:33.516Z"
+      }
+    ],
+    "filter": "Concrete AI and software-development tools, workflows, artifacts, experiments, evaluations, and operational lessons.",
+    "source": "Fresh logged-out rendered browser inspection of the enabled live API sources.",
+    "note": "All enabled sources visited; X discovery used the initially rendered recent timeline batch."
+  },
+  "digest": [
+    {
+      "source_id": "x:simonw",
+      "type": "x",
+      "name": "Simon Willison",
+      "items": [
+        {
+          "published_at": "2026-12-09T02:14:36.758000Z",
+          "url": "https://x.com/simonw/status/2130486239854047346",
+          "topic": "AI and software development",
+          "text": "Today's advent calendar video is an introduction to the Datasette 1.0 alpha json API, including creating restricted access API tokens for inserting and updating data\nThe Datasette JSON API (Datasette Advent Day 8)",
+          "quote_tweet": null,
+          "author_replies": [],
+          "render_audit": {
+            "root_article_url": "https://x.com/simonw/status/2130486239854047346",
+            "inspected_at": "2026-12-09T04:15:11Z",
+            "quote_card": {
+              "visible": false
+            },
+            "external_link_card": {
+              "visible": false
+            },
+            "native_video": {
+              "visible": false
+            }
+          }
+        },
+        {
+          "published_at": "2026-12-08T20:17:54.972000Z",
+          "url": "https://x.com/simonw/status/2130396474257309968",
+          "topic": "AI and software development",
+          "text": "Here's @cohere Transcribe 2 Nano quantized down to ~265MB running live transcription directly in the browser, and it even worked in Mobile Safari on my iPhone!\nRobert Wittams",
+          "quote_tweet": null,
+          "author_replies": [],
+          "render_audit": {
+            "root_article_url": "https://x.com/simonw/status/2130396474257309968",
+            "inspected_at": "2026-12-09T04:15:15Z",
+            "quote_card": {
+              "visible": false
+            },
+            "external_link_card": {
+              "visible": false
+            },
+            "native_video": {
+              "visible": false
+            }
+          }
+        }
+      ],
+      "handle": "simonw"
+    },
+    {
+      "source_id": "x:mitsuhiko",
+      "type": "x",
+      "name": "Armin Ronacher",
+      "items": [
+        {
+          "published_at": "2026-12-08T19:49:43.055000Z",
+          "url": "https://x.com/mitsuhiko/status/2130389377843118099",
+          "topic": "AI and software development",
+          "text": "Not a very hot take. I think the Rust project hasn't sufficiently warmed up to what's happening to it.\nSteve Klabnik",
+          "quote_tweet": null,
+          "author_replies": [],
+          "render_audit": {
+            "root_article_url": "https://x.com/mitsuhiko/status/2130389377843118099",
+            "inspected_at": "2026-12-09T04:15:28Z",
+            "quote_card": {
+              "visible": false
+            },
+            "external_link_card": {
+              "visible": false
+            },
+            "native_video": {
+              "visible": false
+            }
+          }
+        }
+      ],
+      "handle": "mitsuhiko"
+    },
+    {
+      "source_id": "x:badlogicgames",
+      "type": "x",
+      "name": "Mario Zechner",
+      "items": [],
+      "handle": "badlogicgames",
+      "note": "No relevant items selected from the rendered recent batch."
+    },
+    {
+      "source_id": "x:steipete",
+      "type": "x",
+      "name": "Peter Steinberger",
+      "items": [],
+      "handle": "steipete",
+      "note": "No relevant items selected from the rendered recent batch."
+    },
+    {
+      "source_id": "x:thorstenball",
+      "type": "x",
+      "name": "Thorsten Ball",
+      "items": [
+        {
+          "published_at": "2026-12-08T19:49:52.118000Z",
+          "url": "https://x.com/thorstenball/status/2130389415856074971",
+          "topic": "AI and software development",
+          "text": "If you doubted that this would happen, you probably had a wrong idea of what that custom software would look like.\n\nIt doesn't have to have all features, only the ones you use.\n\nThose features don't have to make sense to other companies.\n\nIt doesn't have to scale. Can run on single machine to serve 5k employees.\n\nCustom software is not a clean extraction of some cells of the feature matrix of the software it imitates.\n\nIt's a smeared and smudged crosscut of those features.\nValentin Ignatev",
+          "quote_tweet": null,
+          "author_replies": [],
+          "render_audit": {
+            "root_article_url": "https://x.com/thorstenball/status/2130389415856074971",
+            "inspected_at": "2026-12-09T04:16:13Z",
+            "quote_card": {
+              "visible": false
+            },
+            "external_link_card": {
+              "visible": false
+            },
+            "native_video": {
+              "visible": false
+            }
+          }
+        }
+      ],
+      "handle": "thorstenball"
+    },
+    {
+      "source_id": "x:geoffreylitt",
+      "type": "x",
+      "name": "Geoffrey Litt",
+      "items": [],
+      "handle": "geoffreylitt",
+      "note": "No relevant items selected from the rendered recent batch."
+    },
+    {
+      "source_id": "x:hamelhusain",
+      "type": "x",
+      "name": "Hamel Husain",
+      "items": [],
+      "handle": "HamelHusain",
+      "note": "No relevant items selected from the rendered recent batch."
+    },
+    {
+      "source_id": "x:rlancemartin",
+      "type": "x",
+      "name": "Lance Martin",
+      "items": [
+        {
+          "published_at": "2026-12-08T19:08:34.203000Z",
+          "url": "https://x.com/RLanceMartin/status/2130379022727324044",
+          "topic": "AI and software development",
+          "text": "agent harnesses can accumulate structural debt that limits the performance of stronger models. here's an overview of common harness anti-patterns:\nLance Martin",
+          "quote_tweet": null,
+          "author_replies": [],
+          "render_audit": {
+            "root_article_url": "https://x.com/RLanceMartin/status/2130379022727324044",
+            "inspected_at": "2026-12-09T04:16:30Z",
+            "quote_card": {
+              "visible": false
+            },
+            "external_link_card": {
+              "visible": false
+            },
+            "native_video": {
+              "visible": false
+            }
+          },
+          "media": [
+            {
+              "type": "photo",
+              "url": "https://pbs.twimg.com/media/HYtxwwMaAAAHA_7?format=jpg&name=medium",
+              "width": 1200,
+              "height": 480
+            }
+          ]
+        },
+        {
+          "published_at": "2026-12-08T19:05:39.868000Z",
+          "url": "https://x.com/RLanceMartin/status/2130378291513299171",
+          "topic": "AI and software development",
+          "text": "Unhobbling agent harnesses\n8 min read\n\nAgent harnesses need to balance adding structure with getting out of the model's way. Harness engineering often involves adding structure, such as prescriptive instructions, to patch model limitations or fix observed agent failures. But, as models get more capable, it's important to get out of their way by removing structure that is no longer helpful (Figure 1).\n\nThis article identifies several harness anti-patterns that hobble frontier models, and introduces a skill to help you find and remove them.\n\nFigure 1 | The “goldilocks” zone of harness structure changes from model to model.\nPreface\n\nHyung Won Chung gave a talk on the history of the transformer that I really enjoyed. He mentions that AI research often adds structure, such as modeling assumptions, to work around limited compute. As compute grows, that structure can become a bottleneck. We often forget to remove it.\n\nI've been interested in how the same idea applies to agent harnesses. We add structure to work around a model's limits, but as models improve, we often fail to revisit our assumptions. It's not always obvious which structure has become baggage. This article is a guide to finding and removing it. It focuses on Claude, but many of the principles to apply to other frontier models.\n\nPatching a gap that Claude no longer has\n\nClaude has gotten better at checking its work and longer-horizon tasks, which has turned yesterday’s best practices into today’s anti-patterns. The patches below now often add cost without adding any performance gains.\n\nVerification rituals\n\nEarlier Claude models would call work completed without checking it. To address this, harnesses added structure in the form of prescriptive instructions like “double-check your work.”\n\nMore advanced models, starting with the Opus 5 release, began to check their own work without being asked. We now recommend in our documentation to remove these types of verification ritual instructions.\n\nTo demonstrate the negative effects, we used a verification ritual on a toy support-desk benchmark. When we injected a ritual telling Claude Opus 5.5 to look an order up again after any refund or escalation, we saw cost increase ~23% due to unnecessary lookups without any gain in performance (Figure 2).\n\nFigure 2 | On a support-desk benchmark, a verification ritual telling the agent to look the order up again after any refund or escalation raised cost by ~23% per ticket on average across all 44 tickets.\n\nRedundant review steps\n\nEarlier Claude models were less reliable at long-horizon tasks. This could be mitigated with harnesses that added structure such as prompting Claude to review intermediate actions or work stages to steer its next decision. For example, when building a game maker with Claude Opus 4.5, we added an evaluator agent to test the app after each build stage.\n\nWith Claude Opus 4.6, we moved this evaluator from the intermediate build stages to a single work completion check of the final application. Now you can use harness features, such as /goal in Claude Code and outcomes in Claude Managed Agents (beta), to do those final completion checks using a condition you set or a rubric you provide.\n\nOn our support-desk benchmark, a reviewer that checks every tool call raised cost per ticket by ~89% and didn't improve accuracy (Figure 3).\n\nFigure 3 | On our support-desk benchmark, a reviewer model checking every tool call raised cost ~89% per ticket on average over the baseline harness.\n\nReasoning scaffolds\n\nBefore built-in thinking, Claude could only reason in its visible output. Harnesses added structure that told Claude to think out loud or brainstorm in specific <brainstorm> tags. Later, harnesses also could use dedicated \"think\" tools to enable thinking between tool calls.\n\nStarting with Claude 4 models, interleaved thinking let Claude reason between tool calls natively, and dedicated think tools became unnecessary in most cases. With Opus 5.5, instructions that ask Claude to write out its reasoning may even cause a request to be declined.\n\nTelling Claude how to solve problems\n\nStructure can prescribe how Claude solves a problem, but now Claude can often find a better solution on its own (Figure 4).\n\nFigure 4 | Harnesses can constrain Claude by specifying a particular way to solve problems\n\nFixed process guidance\n\nEarlier Claude models often needed guidance on how to do a task. Harnesses added this structure in code, such as a workflow with a fixed order of steps, or as rules. In our game maker, Claude Opus 4.5 needed long builds split into sprints to stay coherent, and Claude Code used rules to prevent mistakes such as deleting files.\n\nFor models like Claude Opus 5 and Claude Fable 5, Claude Code removed over 80% of its system prompt, including many fixed rules, with no measurable loss on coding evaluations. The change moved judgment from the prompt to Claude.\n\nFor example, the old Claude Code system prompt told Claude to avoid comments by default. That rule was decided in advance, so it could be wrong for a codebase with detailed docstrings. The prompt that replaced it told Claude to match the surrounding code's \"comment density, naming, and idiom,\" so Claude decided based on the codebase context.\n\nOur formalizations of Fermat's Last Theorem (FLT) show a similar shift. In our first formalization, agents lost track of the project in several early attempts. We added structure by switching to Prove2Me, a platform that organized how agents split and tracked the work. An internal research model roughly comparable to Claude Fable 5.1 then completed the proof. In a later run, we replaced Prove2Me with general tools, like git and a SQL database. An early version of Fable 5.2 chose how to coordinate the team (Figure 5). Starting with parts of the earlier proof, the team finished faster and used one-third of the output tokens.\n\nFigure 5 | For the formalization of FLT, we gave Claude a database but did not tell Claude how to use it. The lead agent set up tables that the 1,000-agent team wrote to (red) and read from (green).\n\nNarrow tools\n\nTools shape how Claude solves a problem by determining which actions it can take. Narrow tools can help less capable models by making a specific action easy to find and use. For example, a messaging tool gives agents a clear way to communicate.\n\nBut as Claude gets more capable, a narrow tool can become a ceiling because its author decides in advance what it can do. More capable models can make better use of general tools, which often pair a simple interface Claude understands well with a wide range of uses.\n\nIn our FLT work, we gave agents a shared SQL database instead of a messaging tool. Claude created database tables for announcements, assignments, notes, subtasks, and finished work (Figure 5).\n\nMis-calibrated sub-agents\n\nHarnesses can also shape how Claude solves problems by dividing the work. With earlier models, harnesses sometimes added structure that split context across pre-defined sub-agent roles and enforced sub-agent delegation decisions.\n\nClaude has gotten better at context management and delegates to sub-agents without being told. Across several enterprise deployments, we found that a single agent using skills to manage its context often outperformed a pre-defined team of specialist sub-agents.\n\nOn our support-desk benchmark, requiring Claude to send fact-finding to a specialist, rather than just making one available, raised cost per ticket by ~55%. The specialist ran its own lookups, and Claude often looked up the same order anyway (Figure 6).\n\nFigure 6 | On our support-desk benchmark, a mandate to delegate fact-finding to a specialist raised average cost per ticket ~55% over the same harness with the specialist offered but not required.\nHiding or distorting resource signals\n\nTo decide how to solve a problem, Claude often benefits from knowing how much time it has, how much it can spend, and how hard to work. Harnesses can hide or distort these signals (Figure 7).\n\nFigure 7 | Claude can’t plan around a limit it can’t see, and a limit that’s too small stops the work early\n\nUndersized token budgets\n\nHarnesses can add structure that limits Claude's work output, such as a fixed token budget. Token use varies by model and a budget sized for one model may be too small for another.\n\nFor example, thinking, which can increase output tokens per request, was off by default with Claude Opus 4.8 and earlier Opus models. With Opus 5.5, it's always on.\n\nWhen a budget is too small for the task, Claude may stop before the work is done. On our support-desk benchmark, we gave Claude a 6,000-token budget for a shift of 12 tickets and showed it a countdown.\n\nNothing enforced the limit, but as the countdown ran low, Claude stopped and wrote hand-off notes that nothing picked up. It resolved only 41% of the last five tickets in each shift, compared with 100% for a 40,000-token budget (Figure 8).\n\nFigure 8 | On our toy support-desk benchmark, a 6,000-token budget for a shift of 12 tickets left 37 of 90 late-shift tickets resolved (41%), against 90 of 90 with the same countdown from 40,000 tokens. Late shift means the last five tickets, over 18 shifts.\n\nNo sense of time\n\nHarnesses can add structure that limits how long Claude can work, such as a timeout. Without a clock that shows elapsed time against that limit, Claude can misjudge how long it has worked. It may start work it can't finish before the timeout, or stop when it still has time to check its work.\n\nOpus 5.5 is highly responsive to elapsed time when a harness shows it. This is useful for managing sub-agents, where Claude has to make decisions about how to use its allotted time. With a time budget, Claude can pace its work and keep more sub-agents working in parallel to finish sooner.\n\nBoosters\n\nEarlier models were less responsive to instructions. Harnesses added structure to elicit effort from Claude, including instruction boosters like IMPORTANT, MUST, or CRITICAL.\n\nClaude has since become more responsive to the system prompt, and you can use the effort parameter to control how much work it does. Boosters are now a secondary, uncalibrated effort signal. In our support-desk benchmark, “be extra careful on every ticket” added a check of the customer’s refund history on refund tickets, raising cost about 11% (Figure 9).\n\nFigure 9 | On our support-desk benchmark, a booster telling the agent to be extra careful on every ticket raised cost 11% per ticket on average.\nAdding and removing structure\n\nHere is some guidance for how to resolve and avoid these anti-patterns.\n\nVerification\n\nRun checks on finished work against clear completion criteria.\nSend specific verification failures back to Claude, and limit retries.\nAvoid redundant verification instructions or intermediate quality reviews.\n\nEffort\n\nControl how hard Claude works with effort.\nAvoid boosters (IMPORTANT, MUST, CRITICAL) and scripted reasoning.\nIf work looks shallow, try higher effort before adding instructions.\n\nProcess guidance\n\nGive Claude the goal, the reasons behind it, and completion criteria.\nAvoid prescribing steps unless their order or completeness matters.\nRemove outdated rules.\nFor the rules you keep, say when they apply and why.\n\nTool design\n\nGive Claude general tools with simple interfaces (e.g., shell or SQL).\nAvoid overlapping, single-purpose tools.\nKeep narrow tools that enforce a boundary or enable a specific UX.\n\nMulti-agent\n\nTell Claude when sub-agent delegation is worthwhile.\nAvoid mandatory delegation.\nLet Claude divide work by the context each part needs.\nAvoid fixed sub-agent roles (e.g., roles that mirror your org chart).\n\nResource signals and persistence\n\nShow Claude the real time and token limits it should plan around.\nSay whether to finish quickly or use the resources available.\nIf Claude stops early, name the kinds of stops to avoid.\nAvoid hard-coding resource limits that are too small for the task.\nKeep hard limits as backstops and required approvals.\nApplying this guidance\n\nWe also capture this guidance in a skill that can be run in Claude Code. To audit your Claude Code instructions, such as CLAUDE.md and skills, update in your terminal, run this in a session:\n\nbash\n$ claude update\n$ claude\n> /doctor prompt-audit\n\nFor custom harnesses built on Claude Platform, run the following commands in your agent’s working directory to check prompts, tool descriptions, or skills:\n\nbash\n$ claude update\n$ claude\n> /claude-api prompt-audit\n\nYou can also check the harness code itself for anti-patterns:\n\nbash\n> /claude-api harness-audit\n\nWe planted eight anti-patterns in our support-desk benchmark one at a time and ran the matching audit on each. On average, the audit commands reduced cost per ticket by about 23% (Figure 10). We planted these patterns ourselves, so treat this as illustrative.\n\nWe've found these guidelines to be generally useful, but they may not apply to every harness. To find problems specific to yours, let Claude tell you.\n\nFigure 10 | On our support-desk benchmark, the audits cut cost per ticket by about 23% and accuracy rose around 0.8 points. Each point averages five prompt and three harness patterns, each injected and measured separately.\n\nIn unattended runs, give Claude a tool to report problems with its task or environment, such as a missing file, a credential that doesn't work, or a tool that fails without an error. These reports can reveal harness problems you might otherwise miss. /claude-api harness-audit suggests adding this tool to unattended harnesses that don't have one. If your project keeps the reports, the audit uses them as evidence.\n\nOver time, this guidance and the “goldilocks” zone of harness structure change as Claude gets more capable. These commands are updated to capture our best, current guidance, so you can continue to use these commands to calibrate your prompts and harnesses to Claude’s capabilities.\n\nYou can read a version of this article on claude.dev blog here.\n\nLance Martin\nMTS @anthropicai\nMore Articles\nJoin 43.8k followers",
+          "quote_tweet": null,
+          "author_replies": [],
+          "render_audit": {
+            "root_article_url": "https://x.com/RLanceMartin/status/2130378291513299171",
+            "inspected_at": "2026-12-09T04:16:35Z",
+            "quote_card": {
+              "visible": false
+            },
+            "external_link_card": {
+              "visible": false
+            },
+            "native_video": {
+              "visible": false
+            }
+          },
+          "media": [
+            {
+              "type": "photo",
+              "url": "https://pbs.twimg.com/media/HYtxwwMaAAAHA_7?format=jpg&name=medium",
+              "width": 1200,
+              "height": 480
+            },
+            {
+              "type": "photo",
+              "url": "https://pbs.twimg.com/media/HYtruh6acAAro5N.png",
+              "width": 1200,
+              "height": 438
+            },
+            {
+              "type": "photo",
+              "url": "https://pbs.twimg.com/media/HYtr2SNbEAA7DUW.png",
+              "width": 1200,
+              "height": 438
+            },
+            {
+              "type": "photo",
+              "url": "https://pbs.twimg.com/media/HYtsycvb0AAvCo6.png",
+              "width": 1200,
+              "height": 438
+            },
+            {
+              "type": "photo",
+              "url": "https://pbs.twimg.com/media/HYttypAagAAb2Tc.png",
+              "width": 1200,
+              "height": 438
+            },
+            {
+              "type": "photo",
+              "url": "https://pbs.twimg.com/media/HYtt7gZbMAEeYHK.png",
+              "width": 1200,
+              "height": 438
+            },
+            {
+              "type": "photo",
+              "url": "https://pbs.twimg.com/media/HZCRAIEaQAIGNJv.png",
+              "width": 1200,
+              "height": 438
+            }
+          ]
+        }
+      ],
+      "handle": "RLanceMartin"
+    },
+    {
+      "source_id": "x:sgoedecke",
+      "type": "x",
+      "name": "Sean Goedecke",
+      "items": [],
+      "handle": "sgoedecke",
+      "note": "No relevant items selected from the rendered recent batch."
+    },
+    {
+      "source_id": "x:birgitta410",
+      "type": "x",
+      "name": "Birgitta Böckeler",
+      "items": [],
+      "handle": "birgitta410",
+      "note": "No relevant items selected from the rendered recent batch."
+    },
+    {
+      "source_id": "x:bcherny",
+      "type": "x",
+      "name": "Boris Cherny",
+      "items": [],
+      "handle": "bcherny",
+      "note": "No relevant items selected from the rendered recent batch."
+    },
+    {
+      "source_id": "x:trq212",
+      "type": "x",
+      "name": "Thariq Shihipar",
+      "items": [],
+      "handle": "trq212",
+      "note": "No relevant items selected from the rendered recent batch."
+    },
+    {
+      "source_id": "x:_sholtodouglas",
+      "type": "x",
+      "name": "Sholto Douglas",
+      "items": [],
+      "handle": "_sholtodouglas",
+      "note": "No relevant items selected from the rendered recent batch."
+    },
+    {
+      "source_id": "x:karpathy",
+      "type": "x",
+      "name": "Andrej Karpathy",
+      "items": [],
+      "handle": "karpathy",
+      "note": "No relevant items selected from the rendered recent batch."
+    },
+    {
+      "source_id": "youtube:t3dotgg",
+      "type": "youtube",
+      "name": "t3dotgg",
+      "items": [],
+      "handle": "t3dotgg",
+      "note": "No relevant items selected from the rendered recent batch."
+    },
+    {
+      "source_id": "bluesky:danabra.mov",
+      "type": "bluesky",
+      "name": "danabra.mov",
+      "items": [],
+      "handle": "danabra.mov",
+      "note": "No relevant items selected from the rendered recent batch."
+    },
+    {
+      "source_id": "youtube:calebwritescode",
+      "type": "youtube",
+      "name": "calebwritescode",
+      "items": [
+        {
+          "published_at": "2026-12-09T02:03:27Z",
+          "url": "https://www.youtube.com/watch?v=rUmQxcWlpBk",
+          "topic": "AI and software development",
+          "title": "AI vs Cryptography is heading post-quantum..",
+          "media": [
+            {
+              "type": "photo",
+              "url": "https://i.ytimg.com/vi_webp/rUmQxcWlpBk/maxresdefault.webp",
+              "width": 1920,
+              "height": 1080
+            }
+          ]
+        }
+      ],
+      "handle": "calebwritescode"
+    },
+    {
+      "source_id": "youtube:matthew_berman",
+      "type": "youtube",
+      "name": "matthew_berman",
+      "items": [],
+      "handle": "matthew_berman",
+      "note": "No relevant items selected from the rendered recent batch."
+    },
+    {
+      "source_id": "youtube:twominutepapers",
+      "type": "youtube",
+      "name": "TwoMinutePapers",
+      "items": [
+        {
+          "published_at": "2026-12-08T14:23:44Z",
+          "url": "https://www.youtube.com/watch?v=9cAkSBXcPUk",
+          "topic": "AI and software development",
+          "title": "This Free AI Just Made AI Subscriptions Look Ridiculous",
+          "media": [
+            {
+              "type": "photo",
+              "url": "https://i.ytimg.com/vi_webp/9cAkSBXcPUk/maxresdefault.webp",
+              "width": 1920,
+              "height": 1080
+            }
+          ]
+        }
+      ],
+      "handle": "TwoMinutePapers"
+    },
+    {
+      "source_id": "x:adamwathan",
+      "type": "x",
+      "name": "adamwathan",
+      "items": [],
+      "handle": "adamwathan",
+      "note": "No relevant items selected from the rendered recent batch."
+    },
+    {
+      "source_id": "x:mustafaakin",
+      "type": "x",
+      "name": "mustafaakin",
+      "items": [],
+      "handle": "mustafaakin",
+      "note": "No relevant items selected from the rendered recent batch."
+    },
+    {
+      "source_id": "x:dfeinition",
+      "type": "x",
+      "name": "dfeinition",
+      "items": [
+        {
+          "published_at": "2026-12-08T19:17:28.863000Z",
+          "url": "https://x.com/dfeinition/status/2130381265253589149",
+          "topic": "AI and software development",
+          "text": "Claude Tag in Slack is now generally available 🙌\nClaude Tag in Slack is now generally available",
+          "quote_tweet": null,
+          "author_replies": [],
+          "render_audit": {
+            "root_article_url": "https://x.com/dfeinition/status/2130381265253589149",
+            "inspected_at": "2026-12-09T04:17:32Z",
+            "quote_card": {
+              "visible": false
+            },
+            "external_link_card": {
+              "visible": false
+            },
+            "native_video": {
+              "visible": false
+            }
+          }
+        },
+        {
+          "published_at": "2026-12-08T18:11:09.713000Z",
+          "url": "https://x.com/dfeinition/status/2130364575489110403",
+          "topic": "AI and software development",
+          "text": "Once upon a claude artifact",
+          "quote_tweet": null,
+          "author_replies": [],
+          "render_audit": {
+            "root_article_url": "https://x.com/dfeinition/status/2130364575489110403",
+            "inspected_at": "2026-12-09T04:17:36Z",
+            "quote_card": {
+              "visible": false
+            },
+            "external_link_card": {
+              "visible": false
+            },
+            "native_video": {
+              "visible": false
+            }
+          }
+        }
+      ],
+      "handle": "dfeinition"
+    }
+  ]
+}
