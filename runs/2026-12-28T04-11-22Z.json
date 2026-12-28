@@ -1,0 +1,444 @@
+{
+  "collection_schema": 3,
+  "generated_at": "2026-12-28T04:11:22Z",
+  "window": {
+    "start": "2026-12-27T04:11:22Z",
+    "end": "2026-12-28T04:11:22Z",
+    "timezone": "UTC",
+    "duration_hours": 24
+  },
+  "scope": {
+    "sources": [
+      {
+        "id": "x:simonw",
+        "type": "x",
+        "target": "simonw",
+        "label": "Simon Willison",
+        "enabled": true,
+        "addedAt": "2026-09-24T04:17:31Z"
+      },
+      {
+        "id": "x:mitsuhiko",
+        "type": "x",
+        "target": "mitsuhiko",
+        "label": "Armin Ronacher",
+        "enabled": true,
+        "addedAt": "2026-09-24T04:17:31Z"
+      },
+      {
+        "id": "x:badlogicgames",
+        "type": "x",
+        "target": "badlogicgames",
+        "label": "Mario Zechner",
+        "enabled": true,
+        "addedAt": "2026-09-24T04:17:31Z"
+      },
+      {
+        "id": "x:steipete",
+        "type": "x",
+        "target": "steipete",
+        "label": "Peter Steinberger",
+        "enabled": true,
+        "addedAt": "2026-09-24T04:17:31Z"
+      },
+      {
+        "id": "x:thorstenball",
+        "type": "x",
+        "target": "thorstenball",
+        "label": "Thorsten Ball",
+        "enabled": true,
+        "addedAt": "2026-09-24T04:17:31Z"
+      },
+      {
+        "id": "x:geoffreylitt",
+        "type": "x",
+        "target": "geoffreylitt",
+        "label": "Geoffrey Litt",
+        "enabled": true,
+        "addedAt": "2026-09-24T04:17:31Z"
+      },
+      {
+        "id": "x:hamelhusain",
+        "type": "x",
+        "target": "HamelHusain",
+        "label": "Hamel Husain",
+        "enabled": true,
+        "addedAt": "2026-09-24T04:17:31Z"
+      },
+      {
+        "id": "x:rlancemartin",
+        "type": "x",
+        "target": "RLanceMartin",
+        "label": "Lance Martin",
+        "enabled": true,
+        "addedAt": "2026-09-24T04:17:31Z"
+      },
+      {
+        "id": "x:sgoedecke",
+        "type": "x",
+        "target": "sgoedecke",
+        "label": "Sean Goedecke",
+        "enabled": true,
+        "addedAt": "2026-09-24T04:17:31Z"
+      },
+      {
+        "id": "x:birgitta410",
+        "type": "x",
+        "target": "birgitta410",
+        "label": "Birgitta Böckeler",
+        "enabled": true,
+        "addedAt": "2026-09-24T04:17:31Z"
+      },
+      {
+        "id": "x:bcherny",
+        "type": "x",
+        "target": "bcherny",
+        "label": "Boris Cherny",
+        "enabled": true,
+        "addedAt": "2026-09-24T04:17:31Z"
+      },
+      {
+        "id": "x:trq212",
+        "type": "x",
+        "target": "trq212",
+        "label": "Thariq Shihipar",
+        "enabled": true,
+        "addedAt": "2026-09-24T04:17:31Z"
+      },
+      {
+        "id": "x:_sholtodouglas",
+        "type": "x",
+        "target": "_sholtodouglas",
+        "label": "Sholto Douglas",
+        "enabled": true,
+        "addedAt": "2026-09-24T04:17:31Z"
+      },
+      {
+        "id": "x:karpathy",
+        "type": "x",
+        "target": "karpathy",
+        "label": "Andrej Karpathy",
+        "enabled": true,
+        "addedAt": "2026-09-24T04:17:31Z"
+      },
+      {
+        "id": "youtube:t3dotgg",
+        "type": "youtube",
+        "target": "t3dotgg",
+        "enabled": true,
+        "addedAt": "2026-09-25T06:34:31.582Z"
+      },
+      {
+        "id": "bluesky:danabra.mov",
+        "type": "bluesky",
+        "target": "danabra.mov",
+        "enabled": true,
+        "addedAt": "2026-09-25T11:48:52.124Z"
+      },
+      {
+        "id": "youtube:calebwritescode",
+        "type": "youtube",
+        "target": "calebwritescode",
+        "enabled": true,
+        "addedAt": "2026-09-25T11:48:58.816Z"
+      },
+      {
+        "id": "youtube:matthew_berman",
+        "type": "youtube",
+        "target": "matthew_berman",
+        "enabled": true,
+        "addedAt": "2026-09-25T11:49:06.119Z"
+      },
+      {
+        "id": "youtube:twominutepapers",
+        "type": "youtube",
+        "target": "TwoMinutePapers",
+        "enabled": true,
+        "addedAt": "2026-09-25T11:49:12.038Z"
+      },
+      {
+        "id": "x:adamwathan",
+        "type": "x",
+        "target": "adamwathan",
+        "enabled": true,
+        "addedAt": "2026-09-25T12:03:17.198Z"
+      },
+      {
+        "id": "x:mustafaakin",
+        "type": "x",
+        "target": "mustafaakin",
+        "enabled": true,
+        "addedAt": "2026-09-27T05:13:12.037Z"
+      },
+      {
+        "id": "x:dfeinition",
+        "type": "x",
+        "target": "dfeinition",
+        "enabled": true,
+        "addedAt": "2026-10-06T15:41:33.516Z"
+      }
+    ],
+    "filter": "Concrete AI and software-development tools, workflows, artifacts, experiments, evaluations, and operational lessons.",
+    "source": "Fresh logged-out rendered source pages; authenticated API supplied source membership and order.",
+    "note": "X logged-out initial timeline batches were bounded; YouTube inspection covered at most five newest visible videos per channel."
+  },
+  "digest": [
+    {
+      "source_id": "x:simonw",
+      "type": "x",
+      "name": "Simon Willison",
+      "items": [],
+      "handle": "simonw",
+      "note": "No relevant in-window items selected after rendered inspection."
+    },
+    {
+      "source_id": "x:mitsuhiko",
+      "type": "x",
+      "name": "Armin Ronacher",
+      "items": [],
+      "handle": "mitsuhiko",
+      "note": "No relevant in-window items selected after rendered inspection."
+    },
+    {
+      "source_id": "x:badlogicgames",
+      "type": "x",
+      "name": "Mario Zechner",
+      "items": [],
+      "handle": "badlogicgames",
+      "note": "No relevant in-window items selected after rendered inspection."
+    },
+    {
+      "source_id": "x:steipete",
+      "type": "x",
+      "name": "Peter Steinberger",
+      "items": [],
+      "handle": "steipete",
+      "note": "No relevant in-window items selected after rendered inspection."
+    },
+    {
+      "source_id": "x:thorstenball",
+      "type": "x",
+      "name": "Thorsten Ball",
+      "items": [
+        {
+          "published_at": "2026-12-27T18:33:05.230Z",
+          "url": "https://x.com/thorstenball/status/2137255462613532876",
+          "topic": "What programming-language properties matter to coding agents",
+          "text": "I can't come up with a good reason why agents would care about anything in a programming language except two things: \n\n1. Speed of dev cycle\n2. Properties of what it produces\n\nIf JavaScript could compile a AAA game into a 10KB binary in 10ms, JavaScript would win (again).",
+          "quote_tweet": null,
+          "author_replies": [],
+          "render_audit": {
+            "root_article_url": "https://x.com/thorstenball/status/2137255462613532876",
+            "inspected_at": "2026-12-28T04:11:22Z",
+            "quote_card": {
+              "visible": false
+            },
+            "external_link_card": {
+              "visible": false
+            },
+            "native_video": {
+              "visible": false
+            }
+          }
+        },
+        {
+          "published_at": "2026-12-27T08:37:59.835Z",
+          "url": "https://x.com/thorstenball/status/2137105703332409697",
+          "topic": "A non-programmer building a tablet remote with AI",
+          "text": "State of \"non-technical people will vibe code\" at end of 2026:\n\nFriend's son got a Lego truck you can control with a smartphone. He doesn't have one.\n\nHis uncle (a music teacher!) used AI to build him a remote-control app for his tablet & successfully deploy it.",
+          "quote_tweet": null,
+          "author_replies": [],
+          "render_audit": {
+            "root_article_url": "https://x.com/thorstenball/status/2137105703332409697",
+            "inspected_at": "2026-12-28T04:11:22Z",
+            "quote_card": {
+              "visible": false
+            },
+            "external_link_card": {
+              "visible": false
+            },
+            "native_video": {
+              "visible": false
+            }
+          }
+        }
+      ],
+      "handle": "thorstenball"
+    },
+    {
+      "source_id": "x:geoffreylitt",
+      "type": "x",
+      "name": "Geoffrey Litt",
+      "items": [
+        {
+          "published_at": "2026-12-27T20:33:19.526Z",
+          "url": "https://x.com/geoffreylitt/status/2137285721564283017",
+          "topic": "Agent skills as curated links to specialized advice",
+          "text": "Many of my favorite agent skills are: “follow the advice in <relatively unknown blog post or YouTube video that gives great advice about a specific situation>”\n\nWeird how much value there is in knowing the right links now",
+          "quote_tweet": null,
+          "author_replies": [],
+          "render_audit": {
+            "root_article_url": "https://x.com/geoffreylitt/status/2137285721564283017",
+            "inspected_at": "2026-12-28T04:11:22Z",
+            "quote_card": {
+              "visible": false
+            },
+            "external_link_card": {
+              "visible": false
+            },
+            "native_video": {
+              "visible": false
+            }
+          }
+        }
+      ],
+      "handle": "geoffreylitt"
+    },
+    {
+      "source_id": "x:hamelhusain",
+      "type": "x",
+      "name": "Hamel Husain",
+      "items": [],
+      "handle": "HamelHusain",
+      "note": "No relevant in-window items selected after rendered inspection."
+    },
+    {
+      "source_id": "x:rlancemartin",
+      "type": "x",
+      "name": "Lance Martin",
+      "items": [],
+      "handle": "RLanceMartin",
+      "note": "No relevant in-window items selected after rendered inspection."
+    },
+    {
+      "source_id": "x:sgoedecke",
+      "type": "x",
+      "name": "Sean Goedecke",
+      "items": [],
+      "handle": "sgoedecke",
+      "note": "No relevant in-window items selected after rendered inspection."
+    },
+    {
+      "source_id": "x:birgitta410",
+      "type": "x",
+      "name": "Birgitta Böckeler",
+      "items": [],
+      "handle": "birgitta410",
+      "note": "No relevant in-window items selected after rendered inspection."
+    },
+    {
+      "source_id": "x:bcherny",
+      "type": "x",
+      "name": "Boris Cherny",
+      "items": [],
+      "handle": "bcherny",
+      "note": "No relevant in-window items selected after rendered inspection."
+    },
+    {
+      "source_id": "x:trq212",
+      "type": "x",
+      "name": "Thariq Shihipar",
+      "items": [],
+      "handle": "trq212",
+      "note": "No relevant in-window items selected after rendered inspection."
+    },
+    {
+      "source_id": "x:_sholtodouglas",
+      "type": "x",
+      "name": "Sholto Douglas",
+      "items": [],
+      "handle": "_sholtodouglas",
+      "note": "No relevant in-window items selected after rendered inspection."
+    },
+    {
+      "source_id": "x:karpathy",
+      "type": "x",
+      "name": "Andrej Karpathy",
+      "items": [],
+      "handle": "karpathy",
+      "note": "No relevant in-window items selected after rendered inspection."
+    },
+    {
+      "source_id": "youtube:t3dotgg",
+      "type": "youtube",
+      "name": "t3dotgg",
+      "items": [],
+      "handle": "t3dotgg",
+      "note": "No relevant in-window items selected after rendered inspection."
+    },
+    {
+      "source_id": "bluesky:danabra.mov",
+      "type": "bluesky",
+      "name": "danabra.mov",
+      "items": [
+        {
+          "published_at": "2026-12-27T08:37:18.788Z",
+          "url": "https://bsky.app/profile/danabra.mov/post/3n5n7vkv5hs2x",
+          "topic": "Porting an Android game to iOS with an AI coding agent",
+          "text": "wild times. there's an iphone game that doesn't properly support duo's landscape mode so i'm having Astra decompile its Android version and port it to run its original Java code on iOS with shims for native stuff so we can fix landscape mode"
+        },
+        {
+          "published_at": "2026-12-27T08:39:59.888Z",
+          "url": "https://bsky.app/profile/danabra.mov/post/3n5na2ejko22x",
+          "topic": "Porting an Android game to iOS with an AI coding agent",
+          "text": "\"inspired\" by www.highcaffeinecontent.com/blog/2026122..."
+        },
+        {
+          "published_at": "2026-12-27T16:07:41.785Z",
+          "url": "https://bsky.app/profile/danabra.mov/post/3n5nz2vzlxc22",
+          "topic": "Porting an Android game to iOS with an AI coding agent",
+          "text": "k. it works. decompiled java -> AOT'd to C -> iOS.\n\nalso had it fix game menus to have responsive layout by tweaking decompiled java logic in a few places\n\nan important trick was to impose a rule that it must not recreate any game logic, and instead focus on shell that shims Android APIs"
+        }
+      ],
+      "handle": "danabra.mov"
+    },
+    {
+      "source_id": "youtube:calebwritescode",
+      "type": "youtube",
+      "name": "calebwritescode",
+      "items": [],
+      "handle": "calebwritescode",
+      "note": "No relevant in-window items selected after rendered inspection."
+    },
+    {
+      "source_id": "youtube:matthew_berman",
+      "type": "youtube",
+      "name": "matthew_berman",
+      "items": [],
+      "handle": "matthew_berman",
+      "note": "No relevant in-window items selected after rendered inspection."
+    },
+    {
+      "source_id": "youtube:twominutepapers",
+      "type": "youtube",
+      "name": "TwoMinutePapers",
+      "items": [],
+      "handle": "TwoMinutePapers",
+      "note": "No relevant in-window items selected after rendered inspection."
+    },
+    {
+      "source_id": "x:adamwathan",
+      "type": "x",
+      "name": "adamwathan",
+      "items": [],
+      "handle": "adamwathan",
+      "note": "No relevant in-window items selected after rendered inspection."
+    },
+    {
+      "source_id": "x:mustafaakin",
+      "type": "x",
+      "name": "mustafaakin",
+      "items": [],
+      "handle": "mustafaakin",
+      "note": "No relevant in-window items selected after rendered inspection."
+    },
+    {
+      "source_id": "x:dfeinition",
+      "type": "x",
+      "name": "dfeinition",
+      "items": [],
+      "handle": "dfeinition",
+      "note": "No relevant in-window items selected after rendered inspection."
+    }
+  ]
+}
